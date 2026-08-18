@@ -1,0 +1,40 @@
+[
+{
+    "id": "scp-002",
+    "item": "SCP-002",
+    "objectClass": "Euclid",
+    "image": "/images/800px-SCP002.jpg",
+    "containment": "SCP-002 is to remain connected to a suitable power supply at all times, to keep it in what appears to be a recharging mode. In case of electrical outage, the emergency generator is to be engaged immediately. Containment area is to be kept under negative air pressure at all times.",
+    "description": "SCP-002 resembles a tumorous, fleshy growth with a volume of roughly 60 m³ (or 2000 ft³). An iron hatchway on one side leads to its interior, which appears to be a standard low-rent apartment of modest size."
+},
+{
+    "id": "scp-003",
+    "item": "SCP-003",
+    "objectClass": "Euclid",
+    "image": null,
+    "containment": "SCP-003 is to be maintained at a constant temperature of no less than 35°C and ideally kept above 100°C. No living organisms of Category IV or higher multicellular complexity may come into contact with SCP-003.",
+    "description": "SCP-003 consists of two related components of separate origin, referred to as SCP-003-1 and SCP-003-2. SCP-003-1 appears to be composed of chitin, hair, and biology-like constructs with no known biological parallel."
+},
+{
+    "id": "scp-004",
+    "item": "SCP-004",
+    "objectClass": "Euclid",
+    "image": "/images/SCP004_door.jpg",
+    "containment": "When handling items SCP-004-2 through SCP-004-13, proper procedure is vital. The items are not permitted to be moved outside the facility unless accompanied by two Level 4 armed security personnel.",
+    "description": "SCP-004 consists of an old wooden barn door (SCP-004-1) and a set of twelve rusted steel keys (SCP-004-2 through SCP-004-13). The door itself is the entrance to a spatial anomaly."  },
+{
+    "id": "scp-005",
+    "item": "SCP-005",
+    "objectClass": "Safe",
+    "image": "/images/SCP-005.jpg",
+    "containment": "SCP-005 poses no immediate risk, though its capabilities require special measures to restrict access. Removal of the item from its containment area requires approval from at least one Level 4 administrator.",
+    "description": "SCP-005 resembles an ornate key, displaying the characteristics of a typical mass-produced key used during the 1920s. The key seems capable of opening any lock, mechanical or digital, with relative ease."},
+{
+    "id": "scp-006",
+    "item": "SCP-006",
+    "objectClass": "Safe",
+    "image": null,
+    "containment": "Whereas the nature of SCP-006 does not warrant any extensive containment, a certain level of secrecy is required regarding the object's location and properties.",
+    "description": "SCP-006 is a very small spring located approximately 60 km west of Astrakhan. Direct contact with liquid drawn from SCP-006 bestows extraordinary regenerative properties upon human subjects."
+}
+]
